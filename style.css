@@ -64,3 +64,6 @@ dialog h2{margin:0 0 8px}
 .tile b{font-weight:650;margin-top:auto}.tile small{font-size:14px;color:var(--mute)}
 .tile .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:13px;margin:0 0 10px;color:var(--on);background:var(--green)}.tile.fix .ic{background:#b8232f}
 .tile svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.tile.go svg{fill:currentColor}
+.hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;margin:0 0 6px}.hd h2{margin:0}
+.mark{min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:22px;background:var(--bg);font-weight:600;font-size:15px}.mark[aria-pressed=true]{background:#ffcd00;border-color:#ffcd00;color:#17201c}
+.th{flex:none;width:52px;height:52px;object-fit:contain;background:var(--sign);border-radius:10px;padding:5px}
